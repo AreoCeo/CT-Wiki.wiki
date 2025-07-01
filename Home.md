@@ -11,3 +11,12 @@ This Wiki will show you how to use CyberTalk and the code behind it!
 # What is CyberTalk?
 
 **CyberTalk** is a web-based chat platform with user management and group messaging features, built with Flask and SQLite. It is designed to provide a secure and modern chat experience, supporting features like user registration, login, customizable settings, group chat creation, image uploads, user mentions, and administrative tools.
+
+# How can I access it?
+
+To access **CyberTalk**, simply visit:
+
+[https://example.com](https://example.com)
+
+Log in or register to start chatting!
+
