@@ -4,7 +4,7 @@ This Wiki will show you how to use CyberTalk and the code behind it!
 ***
 # Table of contents
 1. [Code Explanation](CodeExplanation)
-2. [How to use CyberTalk](HowToUse)
+2. [How to use CyberTalk](How%20To%20Use)
 3. [Features](Features)
 4. [Terms of Service](Terms)
 5. [FAQ](FAQ)
