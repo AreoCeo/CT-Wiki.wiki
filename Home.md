@@ -16,7 +16,7 @@ This Wiki will show you how to use CyberTalk and the code behind it!
 
 To access **CyberTalk**, simply visit:
 
-[https://example.com](https://example.com)
+[https://cybertalk-p12b.onrender.com/](https://cybertalk-p12b.onrender.com/)
 
 Log in or register to start chatting!
 
